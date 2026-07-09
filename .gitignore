@@ -1,0 +1,12 @@
+# Dune build directory (CRITICAL)
+_build/
+
+# Opam / Dune generated files
+*.install
+*.opam
+
+# Editor / OS files
+.DS_Store
+*~
+*.swp
+.merlin
